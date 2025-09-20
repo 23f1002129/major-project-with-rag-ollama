@@ -1,0 +1,12 @@
+/corpus_build/
+/corpus_raw/
+/.venv/
+/__pycache__/
+/.env
+/CORPUS LINKS.TXT
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
